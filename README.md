@@ -7,7 +7,7 @@
 
 ## طريقة التشغيل
 ```
-pip install -r requirements.txt
+pip install pygame-ce
 python main.py
 ```
 
